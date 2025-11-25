@@ -1,0 +1,241 @@
+
+/* Estilos coloridos para catálogo */
+*{box-sizing:border-box}
+body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#F32735,#FCA0C9,#F32735);background-size:300% 300%;animation:gradientMove 10s ease infinite;color:#fff}
+@keyframes gradientMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+header{padding:36px 16px;text-align:center}
+header h1{margin:0;font-size:2rem}
+main{padding:20px 24px}
+.categoria{margin-bottom:48px}
+.categoria h2{font-size:1.6rem;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;justify-items:center}
+.card{width:220px;background:rgba(255,255,255,0.16);padding:14px;border-radius:16px;backdrop-filter:blur(6px);transition:transform .2s}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px}
+.card p{margin:10px 0 0 0;font-weight:600;color:#fff}
+.card:hover{transform:translateY(-6px)}
+footer{padding:18px;text-align:center;background:rgba(0,0,0,0.12);margin-top:30px}
+
+/* --- Modal de imagen ampliada --- */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+.modal img {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+.modal p {
+  color: #fff;
+  margin-top: 10px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 1.2rem;
+}
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+/* Videos en tarjetas */
+.card video {
+  width: 100%;
+  height: 160px; /* Igual que tus imágenes */
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Cursor de video */
+.card video:hover {
+  cursor: pointer;
+}
+
+/* Modal para video ampliado */
+.modal video {
+  max-width: 80%;
+  max-height: 60%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+.modal video {
+  outline: none;
+} 
+/* Fin de estilos de modal */ 
+/* Estilos específicos para categorías */
+.categoria.nike h2 {color: #FFDD00;}
+.categoria.adidas h2 {color: #00FFDD;}
+.categoria.puma h2 {color: #1100ff;}  
+.categoria.reebok h2 {color: #FF00DD;}
+.categoria.new-balance h2 {color: #00DDFF;}
+.categoria.asics h2 {color: #DDFF00;} 
+.categoria.Converse h2 {color: #80ff00;}
+.categoria.vans h2 {color: #00FFA5;} 
+.categoria.underarmour h2 {color: #A500FF;}
+.categoria.skechers h2 {color: #FF5A00;}
+.categoria.fila h2 {color: #5AFF00;}
+.categoria.mizuno h2 {color: #005AFF;}
+.categoria.salomon h2 {color: #FF00A5;}
+.categoria.hoka h2 {color: #A5FF00;}
+.categoria.asics h2 {color: #00A5FF;}
+.categoria.CaterPillar h2 {color: #333333 }
+.categoria.Gucci h2 {color: #ff0000 }
+.categoria.LV h2 {color: #caca13 }
+.categoria.Balenciaga h2 {color: #13caca } 
+.categoria.Reebok h2 {color: #c813ca }
+.categoria.sandalias-y-crocs h2 {color: #1393ca }
+.categoria.kids-niños h2 {color: #ca6813 }
+
+
+/* Fin de estilos específicos para categorías */
+/* Estilos para barra de búsqueda */
+#searchBar {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+}
+#searchBar:focus {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}    
+/* Fin de estilos para barra de búsqueda */ 
+/* Estilos para botón de carga */
+#loadMoreBtn {
+  display: block;
+  margin: 0 auto 48px auto;
+  padding: 12px 24px;
+  font-size: 1rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+#loadMoreBtn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+/* Fin de estilos para botón de carga */  
+/* Estilos para mensajes de estado */
+#statusMessage {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 24px 0;
+  color: #fff;
+}
+/* Fin de estilos para mensajes de estado */
+/* Estilos para modo oscuro */
+body.dark-mode {
+  background: linear-gradient(135deg, #1A1A1A, #333333, #1A1A1A);
+}
+header.dark-mode, footer.dark-mode {
+  background: rgba(255, 255, 255, 0.1);
+}
+#searchBar.dark-mode {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+#loadMoreBtn.dark-mode {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+/* Fin de estilos para modo oscuro */
+/* Estilos para modo claro */
+body.light-mode {
+  background: linear-gradient(135deg, #FFEEEE, #DDEFBB, #FFEEEE);
+  color: #000;
+}
+header.light-mode, footer.light-mode {
+  background: rgba(0, 0, 0, 0.1);
+}
+#searchBar.light-mode {
+  background: rgba(0, 0, 0, 0.1);
+  color: #000;
+}
+#loadMoreBtn.light-mode {
+  background: rgba(0, 0, 0, 0.1);
+  color: #000;
+}
+/* Fin de estilos para modo claro */  
+/* Estilos para animaciones de carga */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.loader {
+  border: 6px solid rgba(255, 255, 255, 0.2);
+  border-top: 6px solid #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+/* Fin de estilos para animaciones de carga */
+
+
+
+
+.modal-content {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-info {
+  max-width: 40%;
+}
+
+.modal-content {
+  animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+
+#modal-img {
+  box-shadow: 0 0 25px rgba(255,255,255,0.2), 0 0 60px rgba(37,211,102,0.4);
+}
+
+@media (max-width: 768px) {
+  .modal-content {
+    flex-direction: column;
+  }
+  #modal-img {
+    max-width: 90%;
+  }
+}
+
+  
+
